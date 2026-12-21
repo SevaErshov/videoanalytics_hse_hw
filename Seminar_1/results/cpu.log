@@ -1,0 +1,97 @@
+[h264 @ 0x70d088380] Reinit context to 320x192, pix_fmt: yuv420p
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'demo_run/demo_vfr.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Duration: 00:00:03.93, start: 0.033008, bitrate: 661 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Constrained Baseline), 1 reference frame (avc1 / 0x31637661), yuv420p(tv, bt709, progressive, left), 320x180 [SAR 1:1 DAR 16:9], 658 kb/s, 25.93 fps, 30 tbr, 15360 tbn, start 0.033008 (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc62.11.100 libx264
+[out#0/null @ 0x70d08c180] No explicit maps, mapping streams automatically...
+[vost#0:0/wrapped_avframe @ 0x70d0dc000] Created video stream from input stream 0:0
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+[vost#0:0/wrapped_avframe @ 0x70d0dc000] Starting thread...
+[vf#0:0 @ 0x70d0e0000] Starting thread...
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Starting thread...
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] Starting thread...
+Press [q] to stop, [?] for help
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[graph -1 input from stream 0:0 @ 0x70d08eb80] w:320 h:180 pixfmt:yuv420p tb:1/15360 fr:30/1 sar:1/1 csp:bt709 range:tv
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0(und): Video: wrapped_avframe, 1 reference frame, yuv420p(tv, bt709, progressive, left), 320x180 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 wrapped_avframe
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+[out#0/null @ 0x70d08c180] Starting thread...
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received flush packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, resetting
+[h264 @ 0x70d089180] Reinit context to 320x192, pix_fmt: yuv420p
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] EOF while reading input
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] Terminating thread with return code 0 (success)
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder thread received EOF packet
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Decoder returned EOF, finishing
+[vist#0:0/h264 @ 0x70d05c480] [dec:h264 @ 0x70d0603c0] Terminating thread with return code 0 (success)
+[vost#0:0/wrapped_avframe @ 0x70d0dc000] [enc:wrapped_avframe @ 0x70cc14460] Encoder thread received EOF
+[vost#0:0/wrapped_avframe @ 0x70d0dc000] Terminating thread with return code 0 (success)
+[out#0/null @ 0x70d08c180] All streams finished
+[out#0/null @ 0x70d08c180] Terminating thread with return code 0 (success)
+[vf#0:0 @ 0x70d0e0000] Filtergraph returned EOF, finishing
+[vf#0:0 @ 0x70d0e0000] All consumers returned EOF
+[vf#0:0 @ 0x70d0e0000] Terminating thread with return code 0 (success)
+[out#0/null @ 0x70d08c180] Output file #0 (pipe:):
+[out#0/null @ 0x70d08c180]   Output stream #0:0 (video): 1020 frames encoded; 1020 packets muxed (424320 bytes); 
+[out#0/null @ 0x70d08c180]   Total: 1020 packets (424320 bytes) muxed
+[out#0/null @ 0x70d08c180] video:414KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 1020 fps=0.0 q=-0.0 Lsize=N/A time=00:00:39.33 bitrate=N/A speed= 746x elapsed=0:00:00.05    
+bench: utime=0.135s stime=0.074s rtime=0.053s
+bench: maxrss=37928960KiB
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000] Input file #0 (demo_run/demo_vfr.mp4):
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000]   Input stream #0:0 (video): 1020 packets read (3237570 bytes); 1020 frames decoded; 0 decode errors; 
+[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ 0x70d060000]   Total: 1020 packets (3237570 bytes) demuxed
+[AVIOContext @ 0x70d060140] Statistics: 3286651 bytes read, 11 seeks
+
+Exiting with exit code 0

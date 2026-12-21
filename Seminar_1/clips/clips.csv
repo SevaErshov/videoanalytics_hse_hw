@@ -1,0 +1,4 @@
+source,folder,start_s,end_s,fps,count,unique,first_pts_s
+demo_run/demo_vfr.mp4,demo_vfr_clip_0,0,2,30,60,52,0.0330078125
+demo_run/demo_cfr.mp4,demo_cfr_clip_0,0,2,30,60,60,0.0
+demo_run/demo_cfr.mp4,demo_cfr_clip_1,2,4,30,60,60,0.0
